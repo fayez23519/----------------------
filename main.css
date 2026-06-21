@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F0F4F8; 
+}
+
+
+.custom-navbar {
+    background-color: #ffffff;
+    padding: 15px 0;
+}
+
+.nav-link {
+    color: #333333 !important;
+    font-weight: 500;
+    margin: 0 10px;
+    position: relative;
+    transition: color .25s ease;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -6px;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg,#FFCC00,#002B49);
+    border-radius: 3px;
+    transition: width .25s ease;
+}
+.nav-link:hover {
+    color: #002B49 !important;
+}
+.nav-link:hover::after {
+    width: 80%;
+}
+
+
+.btn-signup {
+    background-color: #FFCC00; 
+    color: #002B49;
+    font-weight: bold;
+    border: none;
+    padding: 8px 24px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.btn-signup:hover { 
+    background-color: #e6b800; 
+}
+
+
+.btn-search {
+    border: 1px solid #cccccc;
+    background: transparent;
+    color: #002B49;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+
+.text-dark-blue { 
+    color: #002B49; 
+}
+
+
+.btn-quote {
+    background-color: #FFCC00;
+    color: #002B49;
+    font-weight: bold;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 6px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.btn-quote:hover { 
+    background-color: #e6b800; 
+}
+
+.hero-card h1 {
+    font-size: 2.5rem;
+}
+.hero-card p {
+    font-size: 3rem;
+    line-height: 1.8;
+    color: #002B49;
+}
+.btn-readmore {
+    background-color: transparent;
+    color: #002B49;
+    border: 2px solid #b5b5b5;
+    font-weight: 500;
+    padding: 12px 30px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.btn-readmore:hover { 
+    background-color: rgba(0, 0, 0, 0.05); 
+}
+
+.hero-card {
+    background-color: #ffffff;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.08);
+}
+
+@media (min-width: 992px) {
+    .hero-card {
+        background-color: transparent !important;
+        box-shadow: none !important;
+        padding: 0;
+    }
+}
+
+/* Footer link hover styles */
+.site-footer {
+    background: #ffffff;
+    padding: 2rem 0;
+    border-top: 1px solid #e9eef4;
+}
+.site-footer a {
+    color: #6b7a8a;
+    position: relative;
+    text-decoration: none;
+    transition: color .25s ease;
+}
+.site-footer a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 3px;
+    background: #FFCC00;
+    transition: width .25s ease;
+}
+.site-footer a:hover {
+    color: #002B49;
+}
+.site-footer a:hover::after {
+    width: 100%;
+}
